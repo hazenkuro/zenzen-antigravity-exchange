@@ -1,0 +1,71 @@
+{
+ "total_s": 46.936,
+ "spans": [
+  {
+   "line": 1,
+   "start": 0.3,
+   "end": 3.61,
+   "text": "Making everything public just to see it in the Inspector?"
+  },
+  {
+   "line": 2,
+   "start": 3.96,
+   "end": 7.233,
+   "text": "Public means every other script can change that value."
+  },
+  {
+   "line": 3,
+   "start": 7.583,
+   "end": 12.189,
+   "text": "One stray line, and your speed, health, or score silently breaks."
+  },
+  {
+   "line": 4,
+   "start": 12.539,
+   "end": 16.072,
+   "text": "You do not need public. You need SerializeField."
+  },
+  {
+   "line": 5,
+   "start": 16.421,
+   "end": 20.806,
+   "text": "Mark a private field, and Unity still shows it in the Inspector."
+  },
+  {
+   "line": 6,
+   "start": 21.156,
+   "end": 24.762,
+   "text": "You tweak it in the editor. Other scripts cannot touch it."
+  },
+  {
+   "line": 7,
+   "start": 25.112,
+   "end": 28.348,
+   "text": "Same Inspector control, none of the open-door risk."
+  },
+  {
+   "line": 8,
+   "start": 28.698,
+   "end": 32.563,
+   "text": "Private by default, visible only where you choose. Save this."
+  },
+  {
+   "line": 9,
+   "start": 32.913,
+   "end": 38.557,
+   "text": "One catch: SerializeField works on fields Unity can serialize, not everything."
+  },
+  {
+   "line": 10,
+   "start": 38.907,
+   "end": 42.772,
+   "text": "For those, use a property, and expose only what others need."
+  },
+  {
+   "line": 11,
+   "start": 43.122,
+   "end": 46.136,
+   "text": "Show it in the Inspector. Keep it private in code."
+  }
+ ]
+}
